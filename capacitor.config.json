@@ -1,0 +1,14 @@
+{
+  "appId": "uy.com.smi.troncodicom",
+  "appName": "TRONCO DICOM",
+  "webDir": "www",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#0d1117",
+    "scheme": "TRONCO DICOM",
+    "limitsNavigationsToAppBoundDomains": false
+  },
+  "plugins": {
+    "SplashScreen": { "launchShowDuration": 0, "backgroundColor": "#0d1117" }
+  }
+}
